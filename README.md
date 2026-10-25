@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rafa Alifky</h1>
-<h3 align="center">Informatics Engineering student-University of Semarang</h3>
+<h3 align="center">Informatics Engineering student - University of Semarang</h3>
 
 - 📫 How to reach me **alifky059@gmail.com**
 
