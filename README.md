@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:06b6d4,100:10b981&height=220&section=header&text=Rafa%20Alifky&fontSize=56&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Informatics%20Engineering%20%C2%B7%20Universitas%20Semarang&descSize=16&descAlignY=62" width="100%" alt="Rafa Alifky" />
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0d1117,55:0e7490,100:065f46&height=220&section=header&text=Rafa%20Alifky&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=scaleIn&desc=Informatics%20Engineering%20%C2%B7%20Universitas%20Semarang&descSize=16&descAlignY=58" width="100%" alt="Rafa Alifky" />
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Halo%2C+saya+Rafa+Alifky;Mahasiswa+Teknik+Informatika;JavaScript+%C2%B7+MySQL+%C2%B7+Git;I+think+I%27m+a+good+boy" alt="Typing SVG" />
 </p>
