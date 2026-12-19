@@ -31,5 +31,5 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 
 ## Aktivitas
 
-<img src="https://ghchart.rshah.org/06b6d4/rafmerah" alt="Grafik kontribusi" width="100%" />
+<img src="https://ghchart.rshah.org/2ea043/rafmerah" alt="Grafik kontribusi" width="100%" />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
