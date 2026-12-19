@@ -24,9 +24,7 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 
 ## Statistik
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafmerah&theme=dark&hide_border=true&background=0d1117&ring=06b6d4&fire=10b981&currStreakLabel=22d3ee" alt="Streak" />
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rafmerah&theme=dark&hide_border=true&background=0d1117&ring=06b6d4&fire=f97316&currStreakLabel=22d3ee" alt="Streak" />
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafmerah&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="GitHub Stats" />
