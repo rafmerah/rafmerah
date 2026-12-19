@@ -29,6 +29,5 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafmerah&layout=compact&bg_color=135,1e1b4b,0f172a&title_color=22d3ee&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
 </p>
 
-## Aktivitas
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rafmerah&bg_color=0d1117&color=22d3ee&line=06b6d4&point=ffffff&area=true&area_color=06b6d4&hide_border=true" alt="Grafik kontribusi" width="100%" />
+## Aktivitas<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafmerah&theme=tokyonight" alt="Ringkasan profil" width="100%" />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
