@@ -30,6 +30,5 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 </p>
 
 ## Aktivitas
-
-<img src="https://ghchart.rshah.org/2ea043/rafmerah" alt="Grafik kontribusi" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rafmerah&bg_color=0d1117&color=22d3ee&line=06b6d4&point=ffffff&area=true&area_color=06b6d4&hide_border=true" alt="Grafik kontribusi" width="100%" />
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
