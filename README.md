@@ -30,7 +30,7 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 </p>
 
 ## Aktivitas
-<a href="https://github.com/rafmerah/NAMA_REPO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafmerah&repo=NAMA_REPO&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="Proyek" />
+<a href="https://github.com/rafmerah/javascript-30-hari">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafmerah&repo=javascript-30-hari&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="Proyek" />
 </a>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
