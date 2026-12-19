@@ -24,10 +24,15 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 
 ## Statistik
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rafmerah&theme=dark&hide_border=true&background=0d1117&ring=06b6d4&fire=f97316&currStreakLabel=22d3ee" alt="Streak" />
+<p align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=rafmerah&theme=dark&hide_border=true&background=0d1117&ring=f97316&fire=ef4444&currStreakLabel=f97316&currStreakNum=e2e8f0&sideNums=e2e8f0&sideLabels=22d3ee&dates=94a3b8" alt="Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafmerah&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=f97316" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafmerah&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages" />
+</p>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafmerah&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="GitHub Stats" />
+  
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafmerah&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages" />
 </p>
 
