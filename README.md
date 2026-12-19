@@ -39,8 +39,4 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
   <img src="https://img.shields.io/github/created_at/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=22d3ee" alt="Bergabung" />
 </p>
 
-## Aktivitas
-
-<img src="https://raw.githubusercontent.com/rafmerah/rafmerah/output/github-snake-dark.svg" alt="Snake" width="100%" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:06b6d4,100:0ea5e9&height=120&section=footer" width="100%" alt="" />
