@@ -36,7 +36,6 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 <p align="center">
   <img src="https://img.shields.io/github/followers/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=22d3ee" alt="Followers" />
   <img src="https://img.shields.io/github/stars/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=10b981" alt="Stars" />
-  <img src="https://img.shields.io/github/created_at/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=22d3ee" alt="Bergabung" />
-</p>
+ <img src="https://img.shields.io/badge/Universitas-Semarang-0d1117?style=for-the-badge&logo=googlescholar&logoColor=22d3ee" alt="Kampus" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:06b6d4,100:0ea5e9&height=120&section=footer" width="100%" alt="" />
