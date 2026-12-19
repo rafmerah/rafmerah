@@ -39,10 +39,6 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=USERNAME_WAKATIME&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="WakaTime" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=rafmerah&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=6" alt="Trophies" />
 </p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
