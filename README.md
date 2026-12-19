@@ -4,13 +4,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Halo%2C+saya+Rafa+Alifky;Mahasiswa+Teknik+Informatika;JavaScript+%C2%B7+MySQL+%C2%B7+Git;I+think+I%27m+a+good+boy" alt="Typing SVG" />
 </p>
 <p align="center">
-  <a href="mailto:alifky059@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>
-  &nbsp;&nbsp;
-  <a href="https://instagram.com/akunakk12"><img src="https://skillicons.dev/icons?i=instagram" height="44" alt="Instagram" /></a>
-  &nbsp;&nbsp;
-  <a href="https://discord.gg/Jembatan_merah"><img src="https://skillicons.dev/icons?i=discord" height="44" alt="Discord" /></a>
+  <a href="mailto:alifky059@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/akunakk12"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://discord.gg/Jembatan_merah"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
----
 
 ## Tentang
 
