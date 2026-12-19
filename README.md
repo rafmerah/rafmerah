@@ -30,12 +30,7 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 </p>
 
 ## Aktivitas
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rafmerah&theme=dark&hide_border=true&background=0d1117&ring=06b6d4&fire=10b981&currStreakLabel=22d3ee" alt="Streak" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rafmerah&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafmerah&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages" />
-</p>
+<a href="https://github.com/rafmerah/NAMA_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafmerah&repo=NAMA_REPO&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=e2e8f0&icon_color=10b981" alt="Proyek" />
+</a>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:7c3aed,100:4f46e5&height=120&section=footer" width="100%" alt="" />
