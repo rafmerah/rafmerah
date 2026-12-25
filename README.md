@@ -27,3 +27,4 @@ Mahasiswa Teknik Informatika di **Universitas Semarang** yang sedang mendalami p
 <p align="center">
   <img src="https://img.shields.io/github/followers/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=22d3ee" alt="Followers" />
   <img src="https://img.shields.io/github/stars/rafmerah?style=for-the-badge&logo=github&color=0d1117&labelColor=0d1117&logoColor=10b981" alt="Stars" />
+  <img height="165" src="https://wakatime.com/share/@14086d35-16dd-48c2-b3f4-a356f21995e8/596689a9-7420-425b-bb91-8a4651547559.svg" alt="WakaTime Stats" />
